@@ -14,8 +14,10 @@ a mostly 3d printed 4Dof (without gripper) robot arm that uses sg90 servo motors
 - spur gear 16t
 - arm-link-3
 - total: 56.64g @ 15% infill 2 walls (not: not sure if these settings are enough, to be tested)
+  
 electronics
 - 4x sg90 servo motors (including hardware that comes with them)
+  
 hardware
 - 4x m3 * 8mm counter-bore socket cap hex screws
 - 2x m3 nuts
