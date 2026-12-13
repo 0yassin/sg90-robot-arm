@@ -36,4 +36,4 @@ misc
 I haven't actually built the arm yet in real life so I can't really provide instructions just yet, as there are many things I can't verify until it's built irl.
 
 ## onshape link
-[here](https://cad.onshape.com/documents/424c52c3a6af4f72151e1da4/w/ae9fe31b9e58da12b0a8a948/e/41430a0e077bc51b7ae7eec6?renderMode=0&uiState=6b1ea4627a4ddc3ab83a3cfd)
+[here](https://cad.onshape.com/documents/424c52c3a6af4f72151e1da4/w/ae9fe31b9e58da12b0a8a948/e/41430a0e077bc51b7ae7eec6)
