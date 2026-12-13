@@ -5,7 +5,15 @@ a mostly 3d printed 4Dof (without gripper) robot arm that uses sg90 servo motors
 
 # required parts:
 ## 3d printed pieces:
-- tbd
+- base
+- turn table plate
+- spur gear 16t
+- arm-link-1
+- spur gear 32t
+- arm-link-2
+- spur gear 16t
+- arm-link-3
+- total: 56.64g @ 15% infill 2 walls (not: not sure if these settings are enough, to be tested)
 ## electronics
 - 4x sg90 servo motors (including hardware that comes with them)
 ## hardware
