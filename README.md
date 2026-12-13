@@ -1,5 +1,6 @@
 # sg90-robot-arm
 a mostly 3d printed 4Dof (without gripper) robot arm that uses sg90 servo motors
+
 <img width="609" height="499" alt="image" src="https://github.com/user-attachments/assets/5731549c-49e4-4037-b7eb-e949fa858f1a" />
 
 # required parts:
